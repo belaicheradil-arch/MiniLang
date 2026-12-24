@@ -1,0 +1,12 @@
+saisir jour
+
+switch jour
+case 1:
+    afficher "Lundi"
+case 2:
+    afficher "Mardi"
+case 3:
+    afficher "Mercredi"
+default:
+    afficher "Jour invalide"
+fin
